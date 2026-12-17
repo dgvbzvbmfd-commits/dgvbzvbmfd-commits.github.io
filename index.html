@@ -1,68 +1,154 @@
-<!DOCTYPE html>
+﻿<!doctype html>
 <html lang="en-GB">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Keyn Gaughan’s data analytics portfolio. Explore MiniMe, my solo course project, and my experience with Excel, SQL, Python and Power BI.">
+  <title>Keyn Gaughan — Data Analyst</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="wave.js" defer></script>
+  <script src="projects.js" defer></script>
 </head>
-<body>
-    <header>
-        <h1>My Portfolio</h1>
-    </header>
-
-    <main>
-        <!-- Section 1 -->
-        <section id="personal-information">
-            <h2>Personal Information</h2>
-
-            <h3>Name</h3>
-            <p>Keyn Gaughan</p>
-
-            <h3>Contact Details</h3>
-            <ul>
-                <li>Email: keyngaughan@hotmail.co.uk</li>
-                <li>LinkedIn: www.linkedin.com/in/keyngaughan</li>
-                <li>GitHub: https://github.com/dgvbzvbmfd-commits</li>
-                <li>Other social media: Your professional social media handles</li>
-            </ul>
-        </section>
-
-        <!-- Section 2 -->
-        <section id="bio">
-            <h2>Bio</h2>
-
-            <h3>About Me</h3>
-            <p>I'm an entry level data analyst with a huge interest in technology and specifically AI, currently I'm undergoing a 12 week data analytics bootcamp to refine my skills and prepare myself for the workplace.</p>
-
-            <h3>Experience</h3>
-            <p>Describe your relevant education, training and work experience.</p>
-
-            <h3>Skills &amp; Preferred Tools</h3>
-            <ul>
-                <li>Skill or tool 1</li>
-                <li>Skill or tool 2</li>
-                <li>Skill or tool 3</li>
-            </ul>
-        </section>
-
-        <!-- Section 3 -->
-        <section id="projects">
-            <h2>Projects</h2>
-
-            <article>
-                <h3>Project 1: Project Title</h3>
-                <p>Provide a brief description of your project.</p>
-
-                <h4>Challenges</h4>
-                <p>Explain the challenges you faced and how you overcame them.</p>
-
-                <h4>Process</h4>
-                <p>Describe your approach, the tools you used and the steps you took.</p>
-
-                <h4>Outcome</h4>
-                <p>Summarise your results and what you learned.</p>
-            </article>
-        </section>
-    </main>
+<body id="top">
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></symbol>
+  </svg>
+  <header class="wrap">
+    <a href="#top" class="logo" aria-label="Keyn Gaughan home">KG<span>.</span></a>
+    <nav aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+      <!-- When the approved PDF is ready, replace the status with
+           <a class="button outline" href="Keyn-Gaughan-CV.pdf">View CV <svg class="icon up" aria-hidden="true"><use href="#arrow"/></svg></a> -->
+      <span class="cv-status">CV <span>coming soon</span></span>
+    </nav>
+  </header>
+  <main>
+    <section class="hero wrap" aria-labelledby="name">
+      <div class="intro">
+        <p class="label"><span class="dot"></span> Data analytics portfolio</p>
+        <h1 id="name">Keyn Gaughan<span>.</span></h1>
+        <p class="role">Data Analyst</p>
+        <p class="bio">I’m a data analyst in training with an interest in gaming and AI. I’m exploring a dataset of 1,000 Steam games and building MiniMe, an AI based on me.</p>
+        <div class="actions">
+          <a class="button primary" href="#projects">View projects <svg class="icon down" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a class="button" href="#contact">Get in touch <svg class="icon" aria-hidden="true"><use href="#mail"/></svg></a>
+        </div>
+      </div>
+      <canvas id="wave" aria-hidden="true"></canvas>
+    </section>
+    <section class="wrap block" id="projects">
+      <h2>Projects<span>.</span></h2>
+      <div class="cards">
+        <article>
+          <div class="art"><img src="minime.svg" alt=""><span class="status">In progress</span></div>
+          <div class="copy">
+            <div class="label">Personal project · AI</div>
+            <h3>MiniMe</h3>
+            <p>If an AI were based on me, would it spend its free time the way I do? I’m building MiniMe to find out. The goal is for it to choose what to do each day without waiting for me to give it a task.</p>
+          </div>
+          <div class="preview concept">
+            <h4>What might MiniMe choose?</h4>
+            <div class="switch" role="group" aria-label="Example activities">
+              <button aria-pressed="true">Study</button>
+              <button aria-pressed="false">Create</button>
+              <button aria-pressed="false">Relax</button>
+            </div>
+            <div class="thought">
+              <svg aria-hidden="true" viewBox="0 0 64 64">
+                <path id="activity" d="M32 20Q19 11 5 16V50Q18 45 32 54Q46 45 59 50V16Q45 11 32 20V54M13 26L24 29M13 35L24 38M40 29L51 26M40 38L51 35"/>
+              </svg>
+              <p id="choice" aria-live="polite">“I wonder how a game decides what an opponent does next. I’ll read up on that today.”</p>
+            </div>
+            <small>Illustrative examples of the idea behind MiniMe.</small>
+          </div>
+        </article>
+        <article>
+          <div class="art steam"><img src="games.svg" alt=""><span class="status">In progress</span></div>
+          <div class="copy">
+            <div class="label">Solo project · Data analytics</div>
+            <h3>Steam games analysis</h3>
+            <p>My course dataset covers 1,000 Steam games, from prices and player reviews to peak player counts. Action accounts for over half the games. Does it still dominate when you split them by price?</p>
+          </div>
+          <div class="preview dataset">
+            <h4>Games by primary genre</h4>
+            <div class="switch" role="group" aria-label="Filter games by recorded price">
+              <button aria-pressed="true">All games</button>
+              <button aria-pressed="false">$0</button>
+              <button aria-pressed="false">Paid</button>
+            </div>
+            <div id="chart" aria-live="polite" aria-atomic="true">
+              <ul id="bars"></ul>
+              <small id="summary"></small>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <div class="wrap background">
+      <section id="experience" aria-labelledby="experience-heading">
+        <h2 id="experience-heading">Experience<span>.</span></h2>
+        <div class="course">
+          <p class="label"><span class="dot"></span>In progress · 12 weeks</p>
+          <h3>Data Analyst Bootcamp</h3>
+          <p>I’m learning to organise data in Excel, query databases with SQL, analyse datasets in Python and build reports in Power BI.</p>
+          <p>I’m putting those skills into practice in my solo project on Steam games. The chart above shows one way to compare genres across price groups.</p>
+        </div>
+      </section>
+      <section id="skills" aria-labelledby="skills-heading">
+        <h2 id="skills-heading">Tools I use<span>.</span></h2>
+        <ul class="tools">
+          <li>
+            <svg aria-hidden="true" viewBox="0 0 48 48">
+              <rect x="13" y="5" width="31" height="38" rx="3" fill="#188653"/>
+              <path d="M28 5h13q3 0 3 3v7H28Z" fill="#43b67a"/>
+              <path d="M28 15h16v18H28Z" fill="#0a6b45"/>
+              <path d="M28 15h16M28 24h16M28 33h16M28 5v38" stroke="#fff" stroke-opacity=".45"/>
+              <rect x="3" y="12" width="24" height="24" rx="2" fill="#115d3c"/>
+              <path d="M10 17l10 14m0-14L10 31" stroke="white" stroke-width="3.3"/>
+            </svg>
+            Excel
+          </li>
+          <li>
+            <svg aria-hidden="true" viewBox="0 0 48 48">
+              <path d="M6 11v26c0 9 36 9 36 0V11" fill="#2168a3"/>
+              <ellipse cx="24" cy="11" rx="18" ry="7" fill="#5a9fd3"/>
+              <path d="M6 20c0 9 36 9 36 0M6 29c0 9 36 9 36 0" fill="none" stroke="#fff" stroke-width="2"/>
+            </svg>
+            SQL
+          </li>
+          <li>
+            <svg aria-hidden="true" viewBox="0 0 48 48">
+              <path fill="#3375a4" d="M24 3Q13 3 13 9v4h12v2H9Q2 15 2 25t7 10h3v-5q0-7 7-7h10q6 0 6-6V9q0-6-11-6"/>
+              <path fill="#ffcb42" d="M24 45q11 0 11-6v-4H23v-2h16q7 0 7-10t-7-10h-3v5q0 7-7 7H19q-6 0-6 6v8q0 6 11 6"/>
+              <g fill="#fff"><circle cx="19" cy="9" r="2"/><circle cx="29" cy="39" r="2"/></g>
+            </svg>
+            Python
+          </li>
+          <li>
+            <svg aria-hidden="true" viewBox="0 0 48 48">
+              <rect x="28" y="4" width="14" height="40" rx="3" fill="#f7cf42"/>
+              <rect x="17" y="14" width="14" height="30" rx="3" fill="#efb615"/>
+              <rect x="6" y="24" width="14" height="20" rx="3" fill="#cd8d08"/>
+            </svg>
+            Power BI
+          </li>
+        </ul>
+      </section>
+    </div>
+    <section id="contact"><div class="wrap block">
+      <h2>Get in touch<span>.</span></h2>
+      <p>Interested in my work or hiring a junior data analyst? I’d love to hear from you.</p>
+      <div class="contacts">
+        <a href="mailto:keyngaughan@hotmail.co.uk">keyngaughan@hotmail.co.uk <svg class="icon" aria-hidden="true"><use href="#mail"/></svg></a>
+        <a href="https://www.linkedin.com/in/keyngaughan">LinkedIn <svg class="icon up" aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a href="https://github.com/dgvbzvbmfd-commits">GitHub <svg class="icon up" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </div></section>
+  </main>
+  <footer class="wrap">© 2026 Keyn Gaughan <a href="#top">Back to top ↑</a></footer>
 </body>
 </html>
